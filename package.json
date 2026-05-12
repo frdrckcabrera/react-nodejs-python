@@ -1,0 +1,22 @@
+{
+  "name": "sales-reporting-platform",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Portfolio-grade sales reporting and data processing platform with React, Node.js, Python, PostgreSQL, Redis, and Docker.",
+  "workspaces": [
+    "apps/api",
+    "apps/web",
+    "packages/shared"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "dev:api": "npm run dev --workspace @sales-reporting/api",
+    "dev:web": "npm run dev --workspace @sales-reporting/web"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
+

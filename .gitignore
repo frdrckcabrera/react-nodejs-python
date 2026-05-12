@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.vite/
+.pytest_cache/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.local
+.DS_Store
+coverage/
+htmlcov/
+exports/
+*.log
+
